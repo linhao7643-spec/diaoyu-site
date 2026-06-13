@@ -1,9 +1,24 @@
 const navToggle = document.querySelector(".nav-toggle");
 const navLinks = document.querySelector(".nav-links");
+const pageId = document.body.dataset.page;
 
 if (navToggle && navLinks) {
   navToggle.addEventListener("click", () => {
     navLinks.classList.toggle("open");
+  });
+}
+
+if (pageId && navLinks) {
+  navLinks.querySelectorAll("a").forEach((link) => {
+    const href = link.getAttribute("href") || "";
+    if (
+      (pageId === "home" && href === "index.html") ||
+      (pageId === "methods" && href === "methods.html") ||
+      (pageId === "species" && href === "species.html") ||
+      (pageId === "gear" && href === "gear.html")
+    ) {
+      link.classList.add("active");
+    }
   });
 }
 
@@ -15,19 +30,24 @@ const observer = new IntersectionObserver(
       }
     });
   },
-  { threshold: 0.15 }
+  { threshold: 0.12 }
 );
 
 document
-  .querySelectorAll(".info-card, .species-card, .gear-panel, .timeline article, .comment-shell")
+  .querySelectorAll(".info-card, .species-card, .gear-panel, .timeline article, .comment-shell, .topic-card, .tips-panel")
   .forEach((element) => {
     element.classList.add("reveal");
     observer.observe(element);
   });
 
+const currentYear = document.getElementById("current-year");
+if (currentYear) {
+  currentYear.textContent = String(new Date().getFullYear());
+}
+
 const giscusConfig = {
   enabled: false,
-  repo: "your-github-username/your-repo-name",
+  repo: "linhao7643-spec/diaoyu-site",
   repoId: "REPLACE_WITH_REPO_ID",
   category: "General",
   categoryId: "REPLACE_WITH_CATEGORY_ID",
