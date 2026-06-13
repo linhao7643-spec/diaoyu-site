@@ -12,6 +12,12 @@
 - `faq.html`：常见问答
 - `article-beginner-kit.html`：新手装备文章示例
 - `article-summer-crucian.html`：季节技巧文章示例
+- `article-first-trip-mistakes.html`：新手避坑文章
+- `article-first-method.html`：钓法选择文章
+- `article-autumn-carp-depth.html`：秋季技巧文章
+- `article-cooling-fish-bite.html`：天气鱼情文章
+- `article-first-rod.html`：鱼竿导购文章
+- `article-budget-combo.html`：预算装备文章
 - `category-beginner.html`：新手入门分类页
 - `category-seasonal.html`：季节技巧分类页
 - `category-gear-guides.html`：装备导购分类页
