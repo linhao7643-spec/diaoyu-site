@@ -8,12 +8,17 @@
 - `methods.html`：钓鱼方法
 - `species.html`：鱼类图鉴
 - `gear.html`：渔具选择
+- `articles.html`：精选文章
+- `faq.html`：常见问答
+- `article-beginner-kit.html`：新手装备文章示例
+- `article-summer-crucian.html`：季节技巧文章示例
 
 ## 当前特性
 
 - 多页面静态结构，适合 SEO
 - 统一页头页脚与站内导航
 - 钓鱼方法、鱼类图鉴、渔具推荐三大内容页
+- 文章聚合页、问答页、文章详情页示例
 - 留言板预留，支持后续接入 giscus
 - 广告位、`ads.txt`、`robots.txt`、`sitemap.xml` 已预留
 
@@ -46,3 +51,4 @@
 - 不同鱼种的详细文章页
 - 渔具评测和预算推荐页
 - 常见问题页
+- 月度出钓建议页

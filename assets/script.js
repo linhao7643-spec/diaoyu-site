@@ -15,7 +15,10 @@ if (pageId && navLinks) {
       (pageId === "home" && href === "index.html") ||
       (pageId === "methods" && href === "methods.html") ||
       (pageId === "species" && href === "species.html") ||
-      (pageId === "gear" && href === "gear.html")
+      (pageId === "gear" && href === "gear.html") ||
+      (pageId === "articles" && href === "articles.html") ||
+      (pageId === "article" && href === "articles.html") ||
+      (pageId === "faq" && href === "faq.html")
     ) {
       link.classList.add("active");
     }
@@ -34,7 +37,7 @@ const observer = new IntersectionObserver(
 );
 
 document
-  .querySelectorAll(".info-card, .species-card, .gear-panel, .timeline article, .comment-shell, .topic-card, .tips-panel")
+  .querySelectorAll(".info-card, .species-card, .gear-panel, .timeline article, .comment-shell, .topic-card, .tips-panel, .article-card, .faq-item, .side-card")
   .forEach((element) => {
     element.classList.add("reveal");
     observer.observe(element);

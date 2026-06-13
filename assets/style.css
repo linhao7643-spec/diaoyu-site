@@ -285,6 +285,9 @@ h1 {
 .timeline,
 .gear-layout,
 .tips-layout,
+.article-grid,
+.article-layout,
+.faq-list,
 .species-grid,
 .footer-grid {
   display: grid;
@@ -313,6 +316,15 @@ h1 {
   grid-template-columns: repeat(2, minmax(0, 1fr));
 }
 
+.article-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.article-layout {
+  grid-template-columns: minmax(0, 1.4fr) minmax(280px, 0.6fr);
+  align-items: start;
+}
+
 .species-grid {
   grid-template-columns: repeat(4, minmax(0, 1fr));
 }
@@ -327,7 +339,11 @@ h1 {
 .comment-shell,
 .timeline article,
 .topic-card,
-.tips-panel {
+.tips-panel,
+.article-card,
+.faq-item,
+.article-body,
+.side-card {
   background: var(--paper);
   border: 1px solid var(--line);
   border-radius: var(--radius);
@@ -339,7 +355,11 @@ h1 {
 .gear-panel,
 .timeline article,
 .topic-card,
-.tips-panel {
+.tips-panel,
+.article-card,
+.faq-item,
+.article-body,
+.side-card {
   padding: 24px;
 }
 
@@ -349,6 +369,11 @@ h1 {
 .timeline p,
 .tips-panel li,
 .gear-panel li,
+.article-card p,
+.faq-item p,
+.article-body p,
+.article-body li,
+.side-card li,
 .comment-placeholder p,
 .site-footer p,
 .site-footer li {
@@ -373,6 +398,43 @@ h1 {
 
 .accent {
   background: linear-gradient(180deg, rgba(213, 140, 49, 0.12), rgba(255, 251, 244, 0.95));
+}
+
+.meta-line {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 18px;
+  margin-top: 14px;
+  color: var(--muted);
+  font-size: 0.94rem;
+}
+
+.article-card h2,
+.faq-item h2,
+.article-body h2,
+.side-card h3 {
+  margin-top: 0;
+}
+
+.faq-list {
+  gap: 16px;
+}
+
+.article-hero {
+  padding-bottom: 18px;
+}
+
+.article-shell {
+  padding-top: 28px;
+}
+
+.article-body h2:not(:first-child) {
+  margin-top: 28px;
+}
+
+.article-side {
+  display: grid;
+  gap: 18px;
 }
 
 .check-list {
@@ -432,6 +494,8 @@ h1 {
   .timeline,
   .gear-layout,
   .tips-layout,
+  .article-grid,
+  .article-layout,
   .species-grid,
   .species-grid.wide,
   .footer-grid {
@@ -482,6 +546,10 @@ h1 {
   .timeline article,
   .topic-card,
   .tips-panel,
+  .article-card,
+  .faq-item,
+  .article-body,
+  .side-card,
   .comment-shell {
     padding: 20px;
   }
