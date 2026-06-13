@@ -12,6 +12,9 @@
 - `faq.html`：常见问答
 - `article-beginner-kit.html`：新手装备文章示例
 - `article-summer-crucian.html`：季节技巧文章示例
+- `category-beginner.html`：新手入门分类页
+- `category-seasonal.html`：季节技巧分类页
+- `category-gear-guides.html`：装备导购分类页
 
 ## 当前特性
 
@@ -19,6 +22,7 @@
 - 统一页头页脚与站内导航
 - 钓鱼方法、鱼类图鉴、渔具推荐三大内容页
 - 文章聚合页、问答页、文章详情页示例
+- 分类页结构，适合继续往下堆更多文章
 - 留言板预留，支持后续接入 giscus
 - 广告位、`ads.txt`、`robots.txt`、`sitemap.xml` 已预留
 
@@ -52,3 +56,4 @@
 - 渔具评测和预算推荐页
 - 常见问题页
 - 月度出钓建议页
+- 每个分类下继续补 5 到 10 篇详情文章

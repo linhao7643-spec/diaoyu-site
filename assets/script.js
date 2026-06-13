@@ -18,6 +18,7 @@ if (pageId && navLinks) {
       (pageId === "gear" && href === "gear.html") ||
       (pageId === "articles" && href === "articles.html") ||
       (pageId === "article" && href === "articles.html") ||
+      (pageId === "category" && href === "articles.html") ||
       (pageId === "faq" && href === "faq.html")
     ) {
       link.classList.add("active");
