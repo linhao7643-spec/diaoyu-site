@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">钓鱼教程插图</title>
+  <desc id="desc">展示学习路线、步骤卡片和教程笔记本的插图。</desc>
+  <rect width="1200" height="760" fill="#f6efe4"/>
+  <rect x="110" y="84" width="980" height="590" rx="34" fill="#fffaf2"/>
+  <rect x="160" y="130" width="360" height="500" rx="30" fill="#f4f0e6"/>
+  <rect x="216" y="180" width="160" height="18" rx="9" fill="#0b5d6b"/>
+  <rect x="216" y="218" width="228" height="12" rx="6" fill="#6a8d8b"/>
+  <rect x="216" y="244" width="198" height="12" rx="6" fill="#6a8d8b"/>
+  <circle cx="244" cy="320" r="20" fill="#d88a3a"/>
+  <circle cx="244" cy="396" r="20" fill="#d88a3a"/>
+  <circle cx="244" cy="472" r="20" fill="#d88a3a"/>
+  <rect x="286" y="308" width="148" height="16" rx="8" fill="#0b5d6b"/>
+  <rect x="286" y="384" width="136" height="16" rx="8" fill="#0b5d6b"/>
+  <rect x="286" y="460" width="152" height="16" rx="8" fill="#0b5d6b"/>
+  <path d="M580 220h378" stroke="#d1dfdb" stroke-width="12" stroke-linecap="round"/>
+  <path d="M580 380h378" stroke="#d1dfdb" stroke-width="12" stroke-linecap="round"/>
+  <path d="M580 540h378" stroke="#d1dfdb" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="632" cy="220" r="34" fill="#d8efe9"/>
+  <circle cx="772" cy="380" r="34" fill="#d8efe9"/>
+  <circle cx="924" cy="540" r="34" fill="#d8efe9"/>
+  <path d="M616 222c12-18 28-24 48-14-8 18-22 28-44 30-10-2-12-8-4-16z" fill="#0b5d6b"/>
+  <path d="M756 382c12-18 28-24 48-14-8 18-22 28-44 30-10-2-12-8-4-16z" fill="#d88a3a"/>
+  <path d="M908 542c12-18 28-24 48-14-8 18-22 28-44 30-10-2-12-8-4-16z" fill="#0b5d6b"/>
+</svg>

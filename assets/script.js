@@ -16,6 +16,9 @@ if (pageId && navLinks) {
       (pageId === "methods" && href === "methods.html") ||
       (pageId === "species" && href === "species.html") ||
       (pageId === "gear" && href === "gear.html") ||
+      (pageId === "news" && href === "news.html") ||
+      (pageId === "tips" && href === "tips.html") ||
+      (pageId === "tutorials" && href === "tutorials.html") ||
       (pageId === "articles" && href === "articles.html") ||
       (pageId === "article" && href === "articles.html") ||
       (pageId === "category" && href === "articles.html") ||

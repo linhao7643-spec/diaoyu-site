@@ -121,6 +121,22 @@ code {
   padding: 72px 0 38px;
 }
 
+.page-hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(320px, 0.8fr);
+  gap: 28px;
+  align-items: center;
+}
+
+.page-hero-media img {
+  width: 100%;
+  display: block;
+  border-radius: 28px;
+  box-shadow: var(--shadow);
+  border: 1px solid rgba(23, 53, 61, 0.08);
+  background: rgba(255, 251, 244, 0.88);
+}
+
 .hero-grid {
   display: grid;
   grid-template-columns: 1.15fr 0.85fr;
@@ -325,6 +341,11 @@ h1 {
   align-items: start;
 }
 
+.news-list {
+  display: grid;
+  gap: 18px;
+}
+
 .species-grid {
   grid-template-columns: repeat(4, minmax(0, 1fr));
 }
@@ -341,6 +362,7 @@ h1 {
 .topic-card,
 .tips-panel,
 .article-card,
+.news-card,
 .faq-item,
 .article-body,
 .side-card {
@@ -357,6 +379,7 @@ h1 {
 .topic-card,
 .tips-panel,
 .article-card,
+.news-card,
 .faq-item,
 .article-body,
 .side-card {
@@ -370,6 +393,7 @@ h1 {
 .tips-panel li,
 .gear-panel li,
 .article-card p,
+.news-card p,
 .faq-item p,
 .article-body p,
 .article-body li,
@@ -417,6 +441,11 @@ h1 {
 
 .category-chip:hover {
   background: rgba(11, 93, 107, 0.14);
+}
+
+.news-card h2 {
+  margin-top: 8px;
+  margin-bottom: 10px;
 }
 
 .accent {
@@ -519,6 +548,7 @@ h1 {
   .tips-layout,
   .article-grid,
   .article-layout,
+  .page-hero-grid,
   .species-grid,
   .species-grid.wide,
   .footer-grid {

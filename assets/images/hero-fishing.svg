@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">清晨湖边钓鱼插画</title>
+  <desc id="desc">一位钓鱼者在湖边清晨出钓，远处有山和飞鸟。</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0%" stop-color="#d8efe9"/>
+      <stop offset="100%" stop-color="#fff8eb"/>
+    </linearGradient>
+    <linearGradient id="water" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0%" stop-color="#76b7bf"/>
+      <stop offset="100%" stop-color="#0c5d6a"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="760" fill="url(#sky)"/>
+  <circle cx="940" cy="140" r="56" fill="#f4c16a" opacity="0.9"/>
+  <path d="M0 330C160 280 260 260 420 290C560 315 650 350 790 340C930 330 1020 280 1200 260V760H0Z" fill="#b7d5be"/>
+  <path d="M0 390C120 360 280 340 430 360C610 384 760 420 930 410C1040 404 1100 390 1200 372V760H0Z" fill="#8ab59c"/>
+  <path d="M0 470C150 445 280 430 430 438C570 446 710 470 860 474C1010 478 1090 460 1200 446V760H0Z" fill="url(#water)"/>
+  <ellipse cx="590" cy="518" rx="220" ry="26" fill="#d7efe9" opacity="0.18"/>
+  <path d="M780 448c18-8 32-22 40-42 20 30 49 54 90 64-42 6-71 0-96-22-11 8-22 10-34 0z" fill="#2f6a61"/>
+  <path d="M160 504c38-38 82-64 116-72-18 40-18 86 6 130 22 40 52 64 82 80H126c8-52 18-98 34-138z" fill="#274d4e"/>
+  <rect x="244" y="432" width="12" height="152" rx="6" fill="#10353e"/>
+  <circle cx="250" cy="410" r="22" fill="#10353e"/>
+  <path d="M250 434l42 52-18 14-36-42z" fill="#10353e"/>
+  <path d="M246 476l-28 84h16l36-76z" fill="#10353e"/>
+  <path d="M256 476l18 84h16l-8-82z" fill="#10353e"/>
+  <path d="M286 472c88-62 198-90 340-78" fill="none" stroke="#6d4b2e" stroke-width="8" stroke-linecap="round"/>
+  <path d="M624 394c32 2 62 10 90 24" fill="none" stroke="#6d4b2e" stroke-width="6" stroke-linecap="round"/>
+  <path d="M712 418c10 12 18 26 20 42" fill="none" stroke="#dbeef1" stroke-width="2"/>
+  <circle cx="732" cy="472" r="4" fill="#dbeef1"/>
+  <path d="M728 476c14 8 26 8 38 0-2 22-14 34-36 36-16-4-24-16-20-36 6 4 12 4 18 0z" fill="#d88a3a"/>
+  <path d="M78 126c16-10 30-10 46 0M118 102c14-10 28-10 40 0M992 210c14-10 28-10 42 0M1030 188c16-10 30-10 46 0" fill="none" stroke="#2f6a61" stroke-width="4" stroke-linecap="round"/>
+</svg>
